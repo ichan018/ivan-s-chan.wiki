@@ -10,3 +10,5 @@ I learned to
 * Create an appealing website
 * Use Google Maps API
 * Include link
+* Connect W3 Spaces and GitHub
+* Learn SEO best practices
